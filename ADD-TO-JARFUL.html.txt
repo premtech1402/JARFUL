@@ -1,0 +1,19 @@
+<!-- Add these lines inside <head>, after the existing viewport meta tag. -->
+<meta name="theme-color" content="#030504">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Jarful">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+
+<!-- Add this immediately before </body>, after the existing application script. -->
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(error => {
+        console.error("Jarful offline support could not be registered:", error);
+      });
+    });
+  }
+</script>
