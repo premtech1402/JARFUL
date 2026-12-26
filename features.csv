@@ -1,0 +1,28 @@
+feature,area,priority,original,clone,notes
+Add an expense or income by hand,entry,must,yes,yes,
+Categories,entry,must,yes,yes,built-in plus your own
+Edit an entry,entry,must,yes,yes,
+Delete an entry,entry,must,yes,yes,
+Transaction list by date range,review,must,yes,yes,
+Spending by category,review,must,yes,yes,tap a category to see its entries
+Income against expenses,review,must,yes,yes,
+Weekly or monthly budget,budgets,must,yes,yes,
+Amount and percent left,budgets,should,yes,partial,amount and jar level; no percent figure
+Bi-weekly budget,budgets,could,yes,no,
+Several budgets at once,budgets,should,yes,yes,one per category
+Per-category limits,budgets,should,yes,yes,
+"Filter and sort by account, category, type, amount or date",review,should,yes,no,
+Calendar of daily net,review,could,yes,no,
+Multiple accounts and net worth,accounts,should,yes,no,
+Recurring payments and subscriptions,recurring,should,yes,no,
+Foreign currency conversion,currency,could,yes,no,Jarful only changes the symbol
+CSV export,data,must,yes,yes,works in the published page; save not tested
+CSV import,data,should,yes,yes,Jarful CSV files only
+Backup and restore,data,should,yes,no,
+App lock and balance blur,privacy,could,yes,no,
+Multiple languages,settings,could,yes,no,
+Receipt and screenshot scan,ai entry,could,yes,no,needs an AI service
+PDF bank statement import,ai entry,could,yes,no,needs an AI service
+Voice entry,ai entry,could,yes,no,needs speech and AI
+"Widgets, Control Center, Siri, Apple Pay automation",platform,could,yes,skip,iOS features a web app cannot offer the same way
+Merchant brand logos,entry,could,yes,skip,logos belong to their owners
